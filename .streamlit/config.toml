@@ -1,0 +1,10 @@
+[theme]
+primaryColor="#FF9900" # Amazon Orange
+backgroundColor="#FFFFFF" # White
+secondaryBackgroundColor="#F0F2F6" # Light Gray
+textColor="#000000" # Black
+font="sans serif"
+
+[global]
+# Set the default page title for the app
+title = "AI E-commerce Recommender"
